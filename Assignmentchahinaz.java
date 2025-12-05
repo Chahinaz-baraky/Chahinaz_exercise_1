@@ -22,10 +22,9 @@ public class Assignmentchahinaz {
 
         // Calculate sum
         int sum = num1 + num2 + num3;
-
         // Display result
         System.out.println("The sum of " + num1 + ", " + num2 + ", and " + num3 + " is: " + sum);
 
-        }
+    }
 
 }
